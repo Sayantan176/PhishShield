@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-cyber-green: #00ff66;
+  --color-cyber-red: #ff3333;
+  --color-cyber-yellow: #ffcc00;
+  --color-cyber-black: #050505;
+  --color-cyber-gray: #121212;
+  --color-cyber-light: #1a1a1a;
+}
+
+@layer base {
+  body {
+    @apply bg-cyber-black text-white font-sans antialiased selection:bg-cyber-green selection:text-black;
+  }
+}
+
+.editorial-grid {
+  background-image: linear-gradient(to right, #ffffff05 1px, transparent 1px),
+                    linear-gradient(to bottom, #ffffff05 1px, transparent 1px);
+  background-size: 40px 40px;
+}

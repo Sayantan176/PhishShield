@@ -1,0 +1,6 @@
+{
+  "name": "PhishShield",
+  "description": "Advanced AI-powered phishing detection and threat analysis for URLs, messages, and screenshots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
